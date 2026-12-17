@@ -446,8 +446,22 @@ p { color: var(--ink-soft); }
   grid-column: span 2;
 }
 
+.catalog-card--wide {
+  grid-column: 1 / -1;
+}
+
+.catalog-card--wide .card-media {
+  aspect-ratio: 32 / 10;
+}
+
+.catalog-card--wide .pipeline {
+  max-width: 640px;
+  margin: 0 auto;
+}
+
 @media (max-width: 620px) {
   .catalog-card--feature { grid-column: span 1; }
+  .catalog-card--wide .card-media { aspect-ratio: 16 / 10; }
 }
 
 .catalog-tag {
