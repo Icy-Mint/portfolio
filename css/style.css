@@ -458,10 +458,6 @@ p { color: var(--ink-soft); }
   background: var(--line-deep);
 }
 
-@media (max-width: 620px) {
-  .catalog-subgrid { grid-template-columns: 1fr; }
-}
-
 .catalog-tag {
   font-family: var(--font-mono);
   font-size: 0.72rem;
