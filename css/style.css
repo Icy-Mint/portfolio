@@ -615,7 +615,7 @@ p { color: var(--ink-soft); }
 }
 
 .swarm-icon--swarm circle { fill: currentColor; stroke: none; }
-.swarm-icon--count rect { fill: currentColor; stroke: none; }
+.swarm-icon--responses circle { fill: currentColor; stroke: none; }
 
 .aqi-dashboard {
   display: flex;
