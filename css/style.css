@@ -450,6 +450,18 @@ p { color: var(--ink-soft); }
   .catalog-card--feature { grid-column: span 1; }
 }
 
+.catalog-subgrid {
+  grid-column: 1 / -1;
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 1px;
+  background: var(--line-deep);
+}
+
+@media (max-width: 620px) {
+  .catalog-subgrid { grid-template-columns: 1fr; }
+}
+
 .catalog-tag {
   font-family: var(--font-mono);
   font-size: 0.72rem;
