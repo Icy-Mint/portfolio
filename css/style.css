@@ -565,6 +565,58 @@ p { color: var(--ink-soft); }
   padding: 0 2px;
 }
 
+.swarm-pipeline {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  width: 100%;
+  list-style: none;
+}
+
+.swarm-pipeline li {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  flex: 1;
+  position: relative;
+  text-align: center;
+}
+
+.swarm-pipeline li:not(:last-child)::after {
+  content: '→';
+  position: absolute;
+  top: 6px;
+  right: -8px;
+  color: var(--ink-faint);
+  font-family: var(--font-mono);
+  font-size: 0.9rem;
+}
+
+.swarm-icon {
+  width: 28px;
+  height: 28px;
+  border-radius: 50%;
+  border: 1.5px solid var(--mint-deep);
+  color: var(--mint-deep);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-bottom: 8px;
+}
+
+.swarm-icon svg {
+  width: 16px;
+  height: 16px;
+  fill: none;
+  stroke: currentColor;
+  stroke-width: 1.6;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+
+.swarm-icon--swarm circle { fill: currentColor; stroke: none; }
+.swarm-icon--count rect { fill: currentColor; stroke: none; }
+
 .aqi-dashboard {
   display: flex;
   justify-content: space-around;

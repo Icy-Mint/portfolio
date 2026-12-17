@@ -263,11 +263,35 @@
         <article class="catalog-card">
           <p class="catalog-tag">PRODUCT — 06</p>
           <div class="card-media card-media--diagram" aria-hidden="true">
-            <ol class="pipeline">
-              <li><span class="pipeline-step">1</span><span class="pipeline-label">Frame</span></li>
-              <li><span class="pipeline-step">2</span><span class="pipeline-label">Swarm</span></li>
-              <li><span class="pipeline-step">3</span><span class="pipeline-label">Count</span></li>
-              <li><span class="pipeline-step">4</span><span class="pipeline-label">Verdict</span></li>
+            <ol class="swarm-pipeline">
+              <li>
+                <span class="swarm-icon swarm-icon--frame">
+                  <svg viewBox="0 0 24 24"><rect x="4" y="4" width="16" height="16" rx="2"/></svg>
+                </span>
+                <span class="pipeline-label">Frame</span>
+              </li>
+              <li>
+                <span class="swarm-icon swarm-icon--swarm">
+                  <svg viewBox="0 0 24 24">
+                    <circle cx="6" cy="6" r="2"/><circle cx="12" cy="6" r="2"/><circle cx="18" cy="6" r="2"/>
+                    <circle cx="6" cy="12" r="2"/><circle cx="12" cy="12" r="2"/><circle cx="18" cy="12" r="2"/>
+                    <circle cx="6" cy="18" r="2"/><circle cx="12" cy="18" r="2"/><circle cx="18" cy="18" r="2"/>
+                  </svg>
+                </span>
+                <span class="pipeline-label">Swarm</span>
+              </li>
+              <li>
+                <span class="swarm-icon swarm-icon--count">
+                  <svg viewBox="0 0 24 24"><rect x="4" y="12" width="4" height="8"/><rect x="10" y="7" width="4" height="13"/><rect x="16" y="3" width="4" height="17"/></svg>
+                </span>
+                <span class="pipeline-label">Count</span>
+              </li>
+              <li>
+                <span class="swarm-icon swarm-icon--verdict">
+                  <svg viewBox="0 0 24 24"><path d="M4 12l5 5L20 6"/></svg>
+                </span>
+                <span class="pipeline-label">Verdict</span>
+              </li>
             </ol>
             <p class="stack-badge">Databricks Apps · Lakebase (Postgres)</p>
           </div>
